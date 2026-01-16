@@ -1,0 +1,1 @@
+console.log("sabastian , age 25 , python");
